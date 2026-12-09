@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="munisbek"/>
+        <attribute name="authors" value="shixn"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 03:34:23 TK"/>
+        <attribute name="created" value="c2hpeG47U0hBWVhOQVpBUjsyMDI2LTEyLTA5OzAzOjMwOjU2IFRLOzI2MTY="/>
+        <attribute name="edited" value="c2hpeG47U0hBWVhOQVpBUjsyMDI2LTEyLTA5OzAzOjM0OjIzIFRLOzE7MjcyMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="mb, kb" type="Real" array="False" size=""/>
+            <input variable="mb"/>
+            <assign variable="mb" expression="mb * 1024"/>
+            <output expression="mb" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
